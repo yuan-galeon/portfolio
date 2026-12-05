@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuan Galeon</title>
+    <title>Yuan Galeon | Portfolio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta name="description" content="Portfolio of Yuan Galeon, a BS IT student (networking track) at De La Salle University – Dasmariñas.">
 </head>
 
 <body>
@@ -17,7 +20,8 @@
                 <a href="#about">About</a>
                 <a href="#work">Work</a>
                 <a href="#contact">Contact</a>
-                <a href="https://github.com/yuan-galeon" target="_blank">GitHub ↗</a>
+                <a href="https://github.com/yuan-galeon" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/yukinon/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
         </nav>
     </header>
@@ -31,11 +35,11 @@
             <h1>Hi, I'm Yuan.</h1>
 
             <p class="intro">
-                I'm an IT student interested in networking, web development, and
+                I'm an IT student interested in networking, web development, AI, and
                 building things with technology.
             </p>
 
-            <a href="#work" class="button">View my work ↓</a>
+            <a href="#work" class="button">View my work</a>
         </section>
 
 
@@ -45,19 +49,35 @@
             <h2>A little about me.</h2>
 
             <p>
-                I'm an IT student in De La Salle University – Dasmariñas.
+                I'm a BS Information Technology student on the networking track at
+                De La Salle University – Dasmariñas, graduating in July 2027. I've
+                completed Cisco Networking Academy coursework covering switching,
+                routing, wireless, network security, and automation, and I practice
+                network design and simulation in Cisco Packet Tracer.
+            </p>
+
+            <p>
+                Outside of networking, I work with Python, Java, JavaScript, and C#,
+                and I enjoy building things that connect hardware and software. My
+                capstone, HushMeter, is an IoT noise monitoring system for a university
+                library, where I handled the research paper and decided on most of the
+                components. I'm currently looking for an internship or entry-level
+                role in networking where I can learn from experienced engineers and
+                contribute to real projects.
             </p>
 
             <div class="skills">
                 <span>Networking</span>
+                <span>Cisco Packet Tracer</span>
                 <span>Java</span>
                 <span>Python</span>
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
+                <span>C#</span>
+                <span>Node.js</span>
             </div>
         </section>
-
 
         <section id="work" class="section">
             <p class="section-number">02 / WORK</p>
@@ -73,18 +93,52 @@
 
                 <h3>HushMeter</h3>
 
-                <p class="project-type">
-                    THESIS · IN DEVELOPMENT
-                </p>
+                <p class="project-type">CAPSTONE PROJECT · 2026</p>
 
                 <p>
                     HushMeter is an IoT-based noise level monitoring system designed to
-                    help maintain a conducive study environment in libraries.
-                    It uses ESP32 and GY-MAX4466 microphone modules to monitor noise levels, 
+                    help maintain a conducive study environment in libraries. It uses
+                    ESP32 and GY-MAX4466 microphone modules to monitor noise levels,
                     provide real-time feedback, record noise events, and enable remote
                     librarian intervention through Telegram.
                 </p>
+                <h4>How it works</h4>
+                <p>
+                    ESP32 boards with GY-MAX4466 microphone modules monitor the noise level
+                    at selected study tables. When the level passes the predefined threshold, the system
+                    sends an alert to the librarian through a Telegram bot, so they can step
+                    in without leaving the desk. Each event is also logged with its time,
+                    table, zone, noise level, and status, which gives the library a record of
+                    where and when noise happens. The Raspberry Pi connects to the library
+                    Wi-Fi to handle the network side of the system.
+                </p>
 
+                <h4>My role</h4>
+                <p>
+                    Worked in a team of three. I decided on most of the components used in
+                    the system and mainly handled the research paper, which covered the study
+                    background, objectives, scope, conceptual framework, and survey results
+                    from 60 respondents. I also contributed to the initial Python prototype
+                    and Telegram bot.
+                </p>
+
+                <h4>Built with</h4>
+                <p>ESP32 · GY-MAX4466 · Python · Telegram Bot API · Raspberry Pi</p>
+
+                <div class="project-images">
+                    <figure>
+                        <img src="images/hushmeter.jpg" alt="HushMeter deployment setup" loading="lazy">
+                        <figcaption>The deployment setup.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/hushmeter-hardware.jpg" alt="HushMeter hardware setup" loading="lazy">
+                        <figcaption>The hardware setup.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/hushmeter-telegram.jpg" alt="Telegram bot commands" loading="lazy">
+                        <figcaption>All the available Telegram commands.</figcaption>
+                    </figure>
+                </div>
             </div>
 
         </section>
@@ -100,8 +154,7 @@
                 collaborations, and opportunities.
             </p>
 
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yugaleon18@gmail.com" 
-                     target="_blank">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yugaleon18@gmail.com" target="_blank">
                 yugaleon18@gmail.com
             </a>
         </section>
@@ -114,4 +167,5 @@
     </footer>
 
 </body>
+
 </html>

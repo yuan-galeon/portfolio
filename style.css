@@ -125,6 +125,11 @@ nav {
     color: #999;
 }
 
+/* Space between the two About paragraphs */
+.section > p + p {
+    margin-top: 16px;
+}
+
 
 /* SKILLS */
 
@@ -169,6 +174,27 @@ nav {
     letter-spacing: 2px;
 }
 
+/* Project description paragraphs (match the grey, readable width of other text) */
+.project p:not(.project-number):not(.project-type) {
+    max-width: 650px;
+    color: #999;
+    margin-top: 16px;
+}
+
+/* "How it works", "My role", "Built with" sub-headings */
+.project h4 {
+    color: #61d9d0;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-top: 40px;
+}
+
+.project h4 + p {
+    margin-top: 10px;
+}
+
 .project a {
     display: inline-block;
 
@@ -181,12 +207,37 @@ nav {
 }
 
 
+/* PROJECT IMAGES */
+
+.project-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    align-items: start;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.project-images img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.project-images figcaption {
+    font-size: 0.85rem;
+    margin-top: 8px;
+    color: #999;
+}
+
+
 /* CONTACT */
 
 #contact a {
     display: inline-block;
 
     margin-top: 30px;
+    margin-right: 30px;
 
     color: #61d9d0;
     font-size: 24px;
@@ -212,7 +263,14 @@ footer {
         padding: 25px 5%;
     }
 
+    /* five links no longer fit on one row at small widths, so let them wrap */
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
     .nav-links {
+        flex-wrap: wrap;
         gap: 12px;
     }
 
@@ -243,6 +301,11 @@ footer {
 
     .project h3 {
         font-size: 45px;
+    }
+
+    #contact a {
+        font-size: 20px;
+        margin-right: 20px;
     }
 
 }
